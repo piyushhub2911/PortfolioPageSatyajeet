@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publish a Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Landing -->
+    <section id="view-landing" class="view">
+      <h1>Publish a Website</h1>
+      <p>Create an account or log in to continue.</p>
+      <div class="actions">
+        <a class="btn" href="#/signup">Sign up</a>
+        <a class="btn btn-secondary" href="#/login">Log in</a>
+      </div>
+    </section>
+
+    <!-- Signup -->
+    <section id="view-signup" class="view">
+      <h1>Sign up</h1>
+      <ul class="errors" id="signup-errors" hidden></ul>
+      <form id="signup-form" novalidate>
+        <label>Name
+          <input type="text" name="name" id="signup-name" required maxlength="100">
+        </label>
+        <label>Email
+          <input type="email" name="email" id="signup-email" required>
+        </label>
+        <label>Address
+          <input type="text" name="address" id="signup-address" required maxlength="300">
+        </label>
+        <label>Password
+          <input type="password" name="password" id="signup-password" required>
+        </label>
+        <button class="btn" type="submit">Create account</button>
+      </form>
+      <p>Already have an account? <a href="#/login">Log in</a></p>
+    </section>
+
+    <!-- Login -->
+    <section id="view-login" class="view">
+      <h1>Log in</h1>
+      <ul class="errors" id="login-errors" hidden></ul>
+      <form id="login-form" novalidate>
+        <label>Email
+          <input type="email" name="email" id="login-email" required>
+        </label>
+        <label>Password
+          <input type="password" name="password" id="login-password" required>
+        </label>
+        <button class="btn" type="submit">Log in</button>
+      </form>
+      <p>Don't have an account? <a href="#/signup">Sign up</a></p>
+    </section>
+
+    <!-- Home -->
+    <section id="view-home" class="view">
+      <h1>Welcome, <span id="home-name"></span></h1>
+      <p>This is your home page.</p>
+      <nav class="actions">
+        <a class="btn" href="#/profile">Profile</a>
+        <button class="btn btn-secondary" id="logout-btn" type="button">Log out</button>
+      </nav>
+
+      <hr class="divider">
+
+      <h2>About</h2>
+      <p class="muted">These options are placeholders for now &mdash; not wired up yet.</p>
+      <div class="grid">
+        <a class="tile" href="#/payment">
+          <span class="tile-icon">&#8377;</span>
+          <span>Payment</span>
+        </a>
+        <a class="tile" href="#/plan">
+          <span class="tile-icon">&#128197;</span>
+          <span>Plan (1 yr)</span>
+        </a>
+        <a class="tile" href="#/profile">
+          <span class="tile-icon">&#9993;</span>
+          <span>Email</span>
+        </a>
+        <a class="tile" href="#/profile">
+          <span class="tile-icon">&#128222;</span>
+          <span>Phone</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Profile -->
+    <section id="view-profile" class="view">
+      <h1>Profile</h1>
+      <p class="success" id="profile-success" hidden></p>
+      <ul class="errors" id="profile-errors" hidden></ul>
+      <form id="profile-form" novalidate>
+        <label>Name
+          <input type="text" id="profile-name" disabled>
+        </label>
+        <label>Email
+          <input type="email" name="email" id="profile-email" required>
+        </label>
+        <label>Phone
+          <input type="text" name="phone" id="profile-phone" maxlength="20">
+        </label>
+        <button class="btn" type="submit">Save</button>
+      </form>
+      <p><a href="#/home">Back to home</a></p>
+    </section>
+
+    <!-- Dummy placeholder (Payment / Plan) -->
+    <section id="view-dummy" class="view">
+      <h1 id="dummy-title"></h1>
+      <p>This feature isn't implemented yet &mdash; this is a placeholder page.</p>
+      <p><a href="#/home">Back to home</a></p>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
